@@ -1,1 +1,2 @@
-Welcome to the bff-project wiki!
+### Definition
+Vår applikation ska kunna matcha padel-spelare med varandra utifrån geografisk position.
