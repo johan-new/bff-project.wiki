@@ -1,4 +1,4 @@
-* Code Coverage x%
-* peer review
-* kod som ej används är borttagen
-* kommenterat enligt JavaDoc-standard
+* Class Code Coverage 75%
+* Peer review
+* Kod som ej används är borttagen
+* Kommenterat enligt JavaDoc-standard
